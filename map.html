@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Interactive Study Map</title>
+  <style>
+    body {
+      
+      font-family: Arial, sans-serif;
+    
+      color: #000;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      max-width: 300px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .card-content h2 {
+      margin: 0 0 10px;
+      font-size: 20px;
+    }
+
+    .card-content p {
+      font-size: 14px;
+      line-height: 1.5;
+      color: #333;
+    }
+
+    .card-content a {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      color: #0077c8;
+      font-weight: bold;
+    }
+
+    .map-container {
+      position: relative;
+      flex: 1;
+      max-width: 800px;
+    }
+
+    .map-container img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .country-labels {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    .label {
+      position: absolute;
+      color: Black;
+      font-weight: bold;
+      font-size: 18px;
+      cursor: pointer;
+      pointer-events: auto;
+      text-shadow: 1px 1px 2px white;
+    }
+
+    /* Manual positioning for countries */
+    .canada { top: 15%; left: 13%; }
+    .usa { top: 25%; left: 15%; }
+    .india { top: 31%; left: 70%; }
+    .aus { top: 70%; left: 79%; }
+    .uk { top: 23%; left: 45%; }
+    .japan { top: 25%; left: 82%; }
+    .bg{
+        background-color: #4D9EDD;
+    }
+  </style>
+</head>
+<body>
+<div class="bg">
+<div class="container ">
+     <!-- Info Card -->
+  <div class="card" id="info-card">
+    <img id="card-img" src="https://annaeverywhere.com/wp-content/uploads/2017/04/Circular-Quay_Charlotte-Karp.jpg" />
+    <div class="card-content">
+      <h2 id="card-title">Study In Australia</h2>
+      <p id="card-text">Study in Australia with Everest Global Network – Unlock your Global Career Dreams! Looking to study in...</p>
+      <a href="#" id="card-link">Learn More →</a>
+    </div>
+  </div>
+
+  <!-- Map with Labels -->
+  <div class="map-container">
+    <img src="https://everestglobalnetwork.com.np/wp-content/uploads/2025/08/World-map.jpg" alt="World Map">
+    <div class="country-labels">
+      <div class="label canada" onmouseover="showCountry('canada')">Canada</div>
+      <div class="label usa" onmouseover="showCountry('usa')">USA</div>
+      <div class="label india" onmouseover="showCountry('india')">India</div>
+      <div class="label aus" onmouseover="showCountry('aus')">Australia</div>
+      <div class="label uk" onmouseover="showCountry('uk')">UK</div>
+      <div class="label japan" onmouseover="showCountry('japan')">Japan</div>
+    </div>
+  </div>
+</div>
+</div>
+<script>
+  const countryData = {
+    canada: {
+      title: "Study in Canada",
+      text: "Canada offers world-class education, safety, and diversity. Discover study opportunities today.",
+      img: "https://webflow-amber-prod.gumlet.io/620e4101b2ce12a1a6bff0e8/64f0ba7690d6e7fe1e73a3ac_Canada%20(1).jpg",
+      link: "#"
+    },
+    usa: {
+      title: "Study in USA",
+      text: "Explore top US universities and make your dreams come true with Everest Global Network.",
+      img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEQHazVx5Zwdr6fdSUxKfMwVo_79PuMB7L2A&s",
+      link: "#"
+    },
+    india: {
+      title: "Study in India",
+      text: "India offers a mix of cultural heritage and modern education. Explore top Indian institutions today.",
+      img: "https://2021-2025.state.gov/wp-content/uploads/2023/07/shutterstock_621278474v2.jpg",
+      link: "#"
+    },
+    aus: {
+      title: "Study in Australia",
+      text: "Study in Australia with Everest Global Network – Unlock your Global Career Dreams!",
+      img: "https://annaeverywhere.com/wp-content/uploads/2017/04/Circular-Quay_Charlotte-Karp.jpg",
+      link: "#"
+    },
+    uk: {
+      title: "Study in UK",
+      text: "Discover the best of British education, from London to Edinburgh, with our guidance and support.",
+      img: "https://assets.insuremytrip.com/wp-content/uploads/2019/01/26102437/travel_insurance_uk_tower_bridge.webp",
+      link: "#"
+    },
+    japan: {
+      title: "Study in Japan",
+      text: "Japan offers high-tech learning with deep culture. Study in Japan with Everest Global’s support.",
+      img: "https://explore-live.s3.eu-west-1.amazonaws.com/medialibraries/explore/explore-media/destinations/asia/japan/japan-thumb.jpg?ext=.jpg",
+      link: "#"
+    }
+  };
+
+  function showCountry(country) {
+    const data = countryData[country];
+    document.getElementById("card-title").innerText = data.title;
+    document.getElementById("card-text").innerText = data.text;
+    document.getElementById("card-img").src = data.img;
+    document.getElementById("card-link").href = data.link;
+  }
+</script>
+
+</body>
+</html> 

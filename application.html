@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Apply Now – Everest Global Network</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #e6f0ff;
+    }
+    .container {
+      display: flex;
+      width: 1300px; /* Fixed width */
+      height: 800px; /* Fixed height */
+      margin: 50px auto;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+      border-radius: 12px;
+      overflow: hidden;
+      background: #fff;
+    }
+    .form-section {
+      background-color: #f0f8ff;
+      flex: 1;
+      padding: 40px;
+    }
+    .form-section h2 {
+      color: #0056b3;
+      margin-bottom: 20px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+    input, textarea, select {
+      margin-bottom: 15px;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+      background: #fff;
+    }
+    input[type="submit"] {
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    input[type="submit"]:hover {
+      background-color: #0056b3;
+    }
+    .image-section {
+      flex: 1;
+      background-image: url('https://img.freepik.com/free-photo/female-redhead-graduate-student-with-diploma-smiling-copyspace_176420-14231.jpg?semt=ais_hybrid&w=740&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+    label {
+      font-size: 14px;
+      color: #333;
+      margin-bottom: 6px;
+    }
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+      }
+      .image-section {
+        height: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+ <!-- <div class="buttons">
+  <a href="#home-section" class="btn apply">APPLY</a> -->
+
+  <div class="container">
+    <div class="form-section">
+      <h2>Apply Now – Everest Global Network</h2>
+      <form action="https://formsubmit.co/everestglobalnetwork@gmail.com" method="POST">
+        <label for="name">Full Name</label>
+        <input id="name" type="text" name="name" placeholder="Full Name" required />
+
+        <label for="email">Email Address</label>
+        <input id="email" type="email" name="email" placeholder="Email Address" required />
+
+        <label for="phone">Phone Number</label>
+        <input id="phone" type="tel" name="phone" placeholder="Phone Number" required />
+
+        <label for="address">Address</label>
+        <textarea id="address" name="address" placeholder="Street, City, Province/State, Postal Code" rows="3" required></textarea>
+
+        <label for="country">Preferred Country</label>
+        <select id="country" name="country" required>
+          <option value="" disabled selected>Select a country</option>
+          <option value="canada">Canada</option>
+          <option value="uk">United Kingdom</option>
+          <option value="australia">Australia</option>
+          <option value="usa">United States</option>
+          <option value="india">India</option>
+          <option value="japan">Japan</option>
+          <option value="new-zealand">New Zealand</option>
+          <option value="other">Other</option>
+        </select>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message" placeholder="Your Message" rows="4"></textarea>
+
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_subject" value="New Application – Everest Global Network" />
+        <input type="hidden" name="_next" value="https://yourwebsite.com/thank-you.html" />
+
+        <input type="submit" value="APPLY" />
+      </form>
+    </div>
+    <div class="image-section"></div>
+  </div>
+</div>
+</body>
+</html>

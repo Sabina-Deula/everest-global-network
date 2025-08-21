@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Everest Global Network</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+ <a href="./index.html"></a>
+  <style>
+    :root {
+      --primary-blue: #068CCE;
+      --dark-color: #000000;
+      --light-gray: #f5f5f5;
+      --white: #ffffff;
+    }
+    
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--white);
+      color: var(--dark-color);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    
+    section {
+      padding: 60px 0;
+    }
+    
+    h1, h2 {
+      color: var(--primary-blue);
+    }
+    
+    /* About Section */
+    .about-section {
+      display: flex;
+      align-items: center;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+    
+    .about-image {
+      flex: 1;
+      min-width: 300px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    
+    .about-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    
+    .about-content {
+      flex: 1;
+      min-width: 300px;
+    }
+    
+    .about-content h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1.5rem;
+    }
+    
+    .about-content p {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+    }
+    
+    /* Mission & Vision Section */
+    .mission-vision {
+      background-color: var(--light-gray);
+    }
+    
+    .mv-container {
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    
+    .mission, .vision {
+      flex: 1;
+      min-width: 300px;
+      padding: 30px;
+      background: var(--white);
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+    
+    .mission h1, .vision h2 {
+      margin-bottom: 1rem;
+    }
+    
+    /* Services Section */
+    .services-section h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--white);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    
+    th, td {
+      padding: 15px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+    
+    th {
+      background-color: var(--primary-blue);
+      color: var(--white);
+      font-weight: 600;
+      text-align: center;
+    }
+    
+    tr:hover {
+      background-color: rgba(6, 140, 206, 0.05);
+    }
+    
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .about-section {
+        flex-direction: column;
+      }
+      
+      .about-content h2 {
+        font-size: 2rem;
+        text-align: center;
+      }
+      
+      .about-content {
+        text-align: center;
+      }
+      
+      .mission, .vision {
+        min-width: 100%;
+      }
+    }
+    /* footer section */
+     * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px 0;
+        }
+
+        .footer {
+            background-color: white;
+            padding: 40px 20px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-content {
+            display: flex;
+            gap: 50px;
+            margin-bottom: 30px;
+        }
+
+        .footer-left {
+            flex: 2;
+            max-width: 400px;
+        }
+
+        .footer-middle {
+            flex: 1;
+        }
+
+        .footer-right {
+            flex: 1.5;
+        }
+
+        /* Company Section */
+        .company-header {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .logo {
+            width: 200px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            margin-bottom: 10px;
+        }
+
+        .logo img {
+            width: 100%;
+            height: auto;
+            max-height: 80px;
+            object-fit: contain;
+        }
+
+        .company-info h2 {
+            display: none;
+        }
+
+        .company-tagline {
+            display: none;
+        }
+
+        .company-description {
+            color: #666;
+            line-height: 1.6;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .comment-section {
+            margin-bottom: 20px;
+        }
+
+        .comment-textarea {
+            width: 100%;
+            min-height: 80px;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            resize: vertical;
+            font-family: inherit;
+            font-size: 14px;
+        }
+
+        .comment-btn {
+            background-color: #1976d2;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 12px;
+            letter-spacing: 0.5px;
+            margin-top: 10px;
+        }
+
+        .comment-btn:hover {
+            background-color: #1565c0;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 8px;
+        }
+
+        .social-link {
+            width: 32px;
+            height: 32px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .facebook { background-color: #3b5998; }
+        .twitter { background-color: #1da1f2; }
+        .instagram { background-color: #e4405f; }
+        .whatsapp { background-color: #25d366; }
+
+        /* Links Section */
+        .footer-section h3 {
+            color: #1976d2;
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .footer-section ul {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+
+        .footer-section li {
+            margin-bottom: 8px;
+        }
+
+        .footer-section a {
+            color: #1976d2;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-section a:hover {
+            text-decoration: underline;
+        }
+
+        /* Contact Section */
+        .contact-info {
+            margin-bottom: 25px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            margin-bottom: 8px;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+
+        .contact-item .icon {
+            color: #1976d2;
+            font-size: 16px;
+            margin-top: 1px;
+            flex-shrink: 0;
+        }
+
+        .contact-item .text {
+            color: #333;
+            flex: 1;
+        }
+
+        .contact-item a {
+            color: #1976d2;
+            text-decoration: none;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .footer-content {
+                flex-direction: column;
+                gap: 30px;
+            }
+        }
+  </style>
+</head>
+<body>
+   
+  <nav>
+    <div class="navbar">
+      <div class="logo">
+		<a href="index.html">
+			<video autoplay loop muted playsinline>
+				<source src="assets/logo.MP4" type="video/mp4">
+			</video>
+		</a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#aboutus">About Us</a></li>
+        <li>
+          <a href="#StudyAbroad">Study Abroad</a>
+          <div class="dropdown-content">
+            <a href="#canada">CANADA</a>
+            <a href="#usa">USA</a>
+            <a href="#uk">UK</a>
+            <a href="#australia.php">AUSTRALIA</a>
+            <a href="#japan">JAPAN</a>
+            <a href="#india">INDIA</a>
+          </div>
+        </li>
+        <li>
+          <a href="#preparationClass">Preparation Test</a>
+          <div class="dropdown-content">
+            <a href="#ielts">IELTS</a>
+            <a href="#pte">PTE</a>
+            <a href="#gmat">GMAT</a>
+          </div>
+        </li>
+       
+      </ul>
+    </div>
+</nav>
+  <!-- About Us Section -->
+  <section class="container">
+    <div class="about-section">
+      <div class="about-image">
+        <img src="logo.jpg" alt="Everest Global Network">
+      </div>
+      <div class="about-content">
+        <h2>About Us</h2>
+        <p>
+          Everest Global Network is a leading educational consultancy dedicated to helping students achieve their dreams of studying abroad. Known for our transparency, reliability, and personalized approach, we guide students through every step from university selection and application to visa processing and pre-departure support.
+        </p>
+        <p>
+          Headquartered in Kathmandu, Nepal, we are expanding across major cities to make global education accessible and achievable. With Everest Global Network, your future begins with the right guidance.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Vision Section -->
+  <section class="mission-vision">
+    <div class="container mv-container">
+      <div class="mission">
+        <h1>Our Mission</h1>
+        <p>At Everest Global Network, our mission is to empower students with the knowledge, confidence, and global access they need to achieve their academic and career dreams. We are committed to providing honest guidance, personalized counseling, and expert support to help students explore world-class educational opportunities. Through integrity, innovation, and unwavering dedication, we aim to bridge the gap between ambition and achievement—guiding every learner beyond borders and into a brighter future.</p>
+      </div>
+      
+      <div class="vision">
+        <h2>Our Vision</h2>
+        <p>At Everest Global Network, our vision is to redefine the future of global education consultancy in Nepal by becoming the most innovative, ethical, and student-focused organization. We aim to empower aspiring students with accurate guidance, global university access, and life-changing international exposure. By 2030, we envision helping thousands of Nepali students fulfill their dreams of studying abroad—building not just careers, but confident global citizens. Our commitment is not just to admission, but to transformation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services-section container">
+    <h2>Our Services</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Service</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Career Counseling</td>
+          <td>Personalized guidance to help students choose the right career path and study options.</td>
+        </tr>
+        <tr>
+          <td>Course Selection</td>
+          <td>Assistance in selecting the most suitable programs based on skills, interests, and goals.</td>
+        </tr>
+        <tr>
+          <td>University Admissions</td>
+          <td>Support in applying to top universities worldwide with a high acceptance rate.</td>
+        </tr>
+        <tr>
+          <td>Visa Assistance</td>
+          <td>Step-by-step help with student visa applications and documentation.</td>
+        </tr>
+        <tr>
+          <td>Scholarship Guidance</td>
+          <td>Information and support in applying for scholarships to reduce education costs.</td>
+        </tr>
+        <tr>
+          <td>Test Preparation</td>
+          <td>Coaching and resources for IELTS, TOEFL, SAT, and other standardized tests.</td>
+        </tr>
+        <tr>
+          <td>Travel &amp; Accommodation</td>
+          <td>Help with booking flights and finding comfortable accommodation near your institution.</td>
+        </tr>
+        <tr>
+          <td>Post-Arrival Support</td>
+          <td>Ongoing assistance after arrival, including settling in and adapting to a new culture.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+  <!-- whychoose -->
+<h2 style="text-align: center; color: #068cce;">Why Choose Everest Global Network</h2>
+<table style="width: 100%; border-collapse: collapse; background: white; box-shadow: 0px 4px 8px rgba(0,0,0,0.1);">
+<tbody>
+<tr>
+<th style="background-color: #068cce; color: white; padding: 12px; border: 1px solid #ddd; font-size: 18px;">Reason</th>
+<th style="background-color: #068cce; color: white; padding: 12px; border: 1px solid #ddd; font-size: 18px;">Description</th>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid #ddd; color: black;">Expert Guidance</td>
+<td style="padding: 12px; border: 1px solid #ddd; color: black;">Our experienced counselors provide personalized advice for every student’s needs.</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid #ddd; color: black;">Global Network</td>
+<td style="padding: 12px; border: 1px solid #ddd; color: black;">Partnerships with top universities and institutions across the world.</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid #ddd; color: black;">Proven Success</td>
+<td style="padding: 12px; border: 1px solid #ddd; color: black;">High success rate in admissions and visa approvals.</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid #ddd; color: black;">Comprehensive Support</td>
+<td style="padding: 12px; border: 1px solid #ddd; color: black;">From career counseling to post-arrival assistance, we guide you at every step.</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid #ddd; color: black;">Scholarship Opportunities</td>
+<td style="padding: 12px; border: 1px solid #ddd; color: black;">We connect students with scholarship programs to make education more affordable.</td>
+</tr>
+</tbody>
+</table>
+  <!-- footer -->
+   <footer class="footer">
+        <div class="footer-content">
+            <!-- Left Section - Company Info -->
+            <div class="footer-left">
+                <div class="company-header">
+                    <div class="logo">
+                        <img src="everestlogo.jpg" alt="Everest Global Network Logo">
+                    </div>
+                </div>
+                
+                <p class="company-description">
+                    Everest Global Network is your trusted guide to international education, dedicated to helping students unlock global opportunities and achieve their dreams abroad.
+                </p>
+
+                <div class="comment-section">
+                    <textarea class="comment-textarea" placeholder="Leave your comment here..."></textarea>
+                    <button class="comment-btn">PUBLIC COMMENT</button>
+                </div>
+
+                <div class="social-links">
+                    <a href="#" class="social-link facebook">f</a>
+                    <a href="#" class="social-link twitter">t</a>
+                    <a href="#" class="social-link instagram">📷</a>
+                    <a href="#" class="social-link whatsapp">💬</a>
+                </div>
+            </div>
+
+            <!-- Middle Section - Links -->
+            <div class="footer-middle">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Blogs</a></li>
+                        <li><a href="#">Find Universities</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">SOP Tips</a></li>
+                        <li><a href="#">Vacancies</a></li>
+                        <li><a href="#">Application Resource</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Right Section - Contact Info -->
+            <div class="footer-right">
+                <div class="footer-section">
+                    <h3>Head Office</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="icon">📍</span>
+                            <span class="text">Everest Global Network, Tinkune, Kathmandu, Nepal</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">📞</span>
+                            <span class="text">+977-9820556001</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">✉️</span>
+                            <span class="text"><a href="mailto:everestglobalnetwork@gmail.com">everestglobalnetwork@gmail.com</a></span>
+                        </div>
+                    </div>
+
+                    <h3>Branch Office</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="icon">📍</span>
+                            <span class="text">Lakshya Global Network, Main Road-09, Opposite to COBASS College- Biratnagar</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">📞</span>
+                            <span class="text">+977-9829757255</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">✉️</span>
+                            <span class="text"><a href="mailto:lakshyaglobalnetwork@gmail.com">lakshyaglobalnetwork@gmail.com</a></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© Copyright The Origin Tech [2025] All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

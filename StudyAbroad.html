@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Destinations | Everest Global Network</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="style.css">
+ <a href="./index.html"></a>
+    <style>
+         body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #000000; /* Default text color to black */
+  }
+  .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+    flex-wrap: wrap;
+  }
+  .text-section {
+    flex: 1;
+    min-width: 280px;
+  }
+  .text-section h1 {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #068cce; /* Title color */
+  }
+  .text-section p {
+    font-size: 20px;
+    color: #000000; /* Dark black text */
+    margin-bottom: 20px;
+    font-weight: 400;
+  }
+  .country-list {
+    list-style-type: disc;
+    padding-left: 20px;
+    font-size: 18px;
+    color: #000000; /* Dark black list items */
+    font-weight: 400;
+  }
+  .image-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    min-width: 280px;
+  }
+  .image-section img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+  @media (max-width: 768px) {
+    .container {
+      flex-direction: column;
+      text-align: center;
+    }
+    .text-section {
+      margin-bottom: 20px;
+    }
+    .country-list {
+      padding-left: 0;
+      list-style-position: inside;
+    }
+  }
+
+.study-countries-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  padding: 20px;
+}
+
+.country-card {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  height: 220px;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.country-card:hover {
+  transform: scale(1.02);
+}
+
+.card-overlay {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  background: rgba(255,255,255,0.9);
+  padding: 10px 15px;
+  border-radius: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-overlay span {
+  font-weight: 600;
+  font-size: 16px;
+  color: #000;
+}
+
+.arrow-btn {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  color: #000;
+  background: #e5e5e5;
+  border-radius: 50%;
+  padding: 6px 12px;
+  transition: background 0.3s;
+}
+
+.arrow-btn:hover {
+  background: #000;
+  color: white;
+}
+/* footersection */
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px 0;
+        }
+
+        .footer {
+            background-color: white;
+            padding: 40px 20px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-content {
+            display: flex;
+            gap: 50px;
+            margin-bottom: 30px;
+        }
+
+        .footer-left {
+            flex: 2;
+            max-width: 400px;
+        }
+
+        .footer-middle {
+            flex: 1;
+        }
+
+        .footer-right {
+            flex: 1.5;
+        }
+
+        /* Company Section */
+        .company-header {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .logo {
+            width: 200px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            margin-bottom: 10px;
+        }
+
+        .logo img {
+            width: 100%;
+            height: auto;
+            max-height: 80px;
+            object-fit: contain;
+        }
+
+        .company-info h2 {
+            display: none;
+        }
+
+        .company-tagline {
+            display: none;
+        }
+
+        .company-description {
+            color: #666;
+            line-height: 1.6;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .comment-section {
+            margin-bottom: 20px;
+        }
+
+        .comment-textarea {
+            width: 100%;
+            min-height: 80px;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            resize: vertical;
+            font-family: inherit;
+            font-size: 14px;
+        }
+
+        .comment-btn {
+            background-color: #1976d2;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 12px;
+            letter-spacing: 0.5px;
+            margin-top: 10px;
+        }
+
+        .comment-btn:hover {
+            background-color: #1565c0;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 8px;
+        }
+
+        .social-link {
+            width: 32px;
+            height: 32px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .facebook { background-color: #3b5998; }
+        .twitter { background-color: #1da1f2; }
+        .instagram { background-color: #e4405f; }
+        .whatsapp { background-color: #25d366; }
+
+        /* Links Section */
+        .footer-section h3 {
+            color: #1976d2;
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .footer-section ul {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+
+        .footer-section li {
+            margin-bottom: 8px;
+        }
+
+        .footer-section a {
+            color: #1976d2;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-section a:hover {
+            text-decoration: underline;
+        }
+
+        /* Contact Section */
+        .contact-info {
+            margin-bottom: 25px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            margin-bottom: 8px;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+
+        .contact-item .icon {
+            color: #1976d2;
+            font-size: 16px;
+            margin-top: 1px;
+            flex-shrink: 0;
+        }
+
+        .contact-item .text {
+            color: #333;
+            flex: 1;
+        }
+
+        .contact-item a {
+            color: #1976d2;
+            text-decoration: none;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .footer-content {
+                flex-direction: column;
+                gap: 30px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <nav>
+    <div class="navbar">
+      <div class="logo">
+		<a href="index.html">
+			<video autoplay loop muted playsinline>
+				<source src="assets/logo.MP4" type="video/mp4">
+			</video>
+		</a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#aboutus">About Us</a></li>
+        <li>
+          <a href="#StudyAbroad">Study Abroad</a>
+          <div class="dropdown-content">
+            <a href="#canada">CANADA</a>
+            <a href="#usa">USA</a>
+            <a href="#uk">UK</a>
+            <a href="#australia.php">AUSTRALIA</a>
+            <a href="#japan">JAPAN</a>
+            <a href="#india">INDIA</a>
+          </div>
+        </li>
+        <li>
+          <a href="#preparationClass">Preparation Test</a>
+          <div class="dropdown-content">
+            <a href="#ielts">IELTS</a>
+            <a href="#pte">PTE</a>
+            <a href="#gmat">GMAT</a>
+          </div>
+        </li>
+       
+      </ul>
+    </div>
+</nav>
+<!-- studyabroadsection -->
+ <div class="container">
+  <!-- Left Side Text -->
+  <div class="text-section">
+    <h1>Everest Global Network</h1>
+    <p>With us, you can apply to the countries like:</p>
+    <ul class="country-list">
+      <li>United States</li>
+      <li>United Kingdom</li>
+      <li>Australia</li>
+      <li>Canada</li>
+      <li>Germany</li>
+      <li>New Zealand</li>
+      <li>India</li>
+    </ul>
+  </div>
+
+  <!-- Right Side Image -->
+  <div class="image-section">
+    <img src="https://i.etsystatic.com/10040283/r/il/b2a985/6558234390/il_fullxfull.6558234390_8pf8.jpg" alt="Everest Global Network" />
+  </div>
+</div>
+
+ <div class="study-countries-grid">
+  <div class="country-card" style="background-image: url(https://www.downunderendeavours.com/wp-content/uploads/2019/05/sydney-things-to-do-800x500-Sydney-Opera-House-8.jpg);">
+    <div class="card-overlay">
+      <span>Study in Australia</span>
+      <a href="#" class="arrow-btn">→</a>
+    </div>
+  </div>
+  
+  <div class="country-card" style="background-image: url(https://assets.insuremytrip.com/wp-content/uploads/2019/01/26102437/travel_insurance_uk_tower_bridge.webp);">
+    <div class="card-overlay">
+      <span>Study in United Kingdom</span>
+      <a href="#" class="arrow-btn">→</a>
+    </div>
+  </div>
+
+  <div class="country-card" style="background-image: url(https://travelfine.es/wp-content/uploads/2023/04/Canada-Principal.jpg);">
+    <div class="card-overlay">
+      <span>Study in Canada</span>
+      <a href="https://everestglobalnetwork.com.np/study-in-canada-made-easy-top-10-universities-visa-tips-scholarships-2025/" class="arrow-btn">→</a>
+    </div>
+  </div>
+
+  <div class="country-card" style="background-image: url(https://www.welleducationhub.edu.np/wp-content/uploads/2024/01/study-in-usa.jpg);">
+    <div class="card-overlay">
+      <span>Study in United States</span>
+      <a href="https://everestglobalnetwork.com.np/study-in-the-usa-ultimate-guide-to-top-universities-scholarships-2025/" class="arrow-btn">→</a>
+    </div>
+  </div>
+
+  <div class="country-card" style="background-image: url(https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/EECD/production/_127033116_gettyimages-457521250.jpg);">
+    <div class="card-overlay">
+      <span>Study in New Zealand</span>
+      <a href="#" class="arrow-btn">→</a>
+    </div>
+  </div>
+
+  <div class="country-card" style="background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLVgOdAPcixKQHBAqqbqbXeJ5mhB3_TrfkUQ&s);">
+    <div class="card-overlay">
+      <span>Study in Europe</span>
+      <a href="#" class="arrow-btn">→</a>
+    </div>
+  </div>
+</div>
+
+ <!-- footersection -->
+    <footer class="footer">
+        <div class="footer-content">
+            <!-- Left Section - Company Info -->
+            <div class="footer-left">
+                <div class="company-header">
+                    <div class="logo">
+                        <img src="everestlogo.jpg" alt="Everest Global Network Logo">
+                    </div>
+                </div>
+                
+                <p class="company-description">
+                    Everest Global Network is your trusted guide to international education, dedicated to helping students unlock global opportunities and achieve their dreams abroad.
+                </p>
+
+                <div class="comment-section">
+                    <textarea class="comment-textarea" placeholder="Leave your comment here..."></textarea>
+                    <button class="comment-btn">PUBLIC COMMENT</button>
+                </div>
+
+                <div class="social-links">
+                    <a href="#" class="social-link facebook">f</a>
+                    <a href="#" class="social-link twitter">t</a>
+                    <a href="#" class="social-link instagram">📷</a>
+                    <a href="#" class="social-link whatsapp">💬</a>
+                </div>
+            </div>
+
+            <!-- Middle Section - Links -->
+            <div class="footer-middle">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Blogs</a></li>
+                        <li><a href="#">Find Universities</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">SOP Tips</a></li>
+                        <li><a href="#">Vacancies</a></li>
+                        <li><a href="#">Application Resource</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Right Section - Contact Info -->
+            <div class="footer-right">
+                <div class="footer-section">
+                    <h3>Head Office</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="icon">📍</span>
+                            <span class="text">Everest Global Network, Tinkune, Kathmandu, Nepal</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">📞</span>
+                            <span class="text">+977-9820556001</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">✉️</span>
+                            <span class="text"><a href="mailto:everestglobalnetwork@gmail.com">everestglobalnetwork@gmail.com</a></span>
+                        </div>
+                    </div>
+
+                    <h3>Branch Office</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="icon">📍</span>
+                            <span class="text">Lakshya Global Network, Main Road-09, Opposite to COBASS College- Biratnagar</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">📞</span>
+                            <span class="text">+977-9829757255</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">✉️</span>
+                            <span class="text"><a href="mailto:lakshyaglobalnetwork@gmail.com">lakshyaglobalnetwork@gmail.com</a></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© Copyright The Origin Tech [2025] All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

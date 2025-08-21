@@ -1,0 +1,119 @@
+<style>
+  .essential-section {
+    width: 100%;
+    background-color: #f9f9f9;
+    text-align: center;
+    padding: 50px 20px;
+    font-family: 'Arial', sans-serif;
+  }
+
+  .essential-section h2 {
+    color: #068cce;
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+
+  .essential-section h3 {
+    font-size: 22px;
+    margin-bottom: 40px;
+    color: #000;
+  }
+
+  .essential-services {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .service-box {
+    background: #fff;
+    width: 320px;
+    height: 420px; /* Increased height */
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+    cursor: pointer;
+    text-decoration: none;
+    color: #000;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .service-box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+
+  .service-box-content {
+    padding: 25px;
+    flex-grow: 1;
+  }
+
+  .service-box-content h4 {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+
+  .service-box-content p {
+    font-size: 15px;
+    color: #555;
+  }
+
+  .service-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  }
+
+  .service-box:hover .service-box-content h4::after {
+    content: " for Everest Global Network";
+    display: block;
+    font-size: 13px;
+    color: #068cce;
+    margin-top: 5px;
+  }
+
+  @media (max-width: 768px) {
+    .service-box {
+      width: 90%;
+    }
+  }
+</style>
+
+<div class="essential-section">
+  <h2>Essential Services</h2>
+  <h3>Get The Lowest Rate</h3>
+
+  <div class="essential-services">
+    <!-- Flight -->
+    <a class="service-box" href="https://sastotickets.com/" target="_blank">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD7Bw4J6WMPxCVpD8Mor_LFzJg0nojA8GaEQ&s" alt="Flight">
+      <div class="service-box-content">
+        <h4>Get Ticket</h4>
+        <p>Domestic & International Tickets</p>
+      </div>
+    </a>
+
+    <!-- Rooms -->
+    <a class="service-box" href="https://sastotickets.com/" target="_blank">
+      <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/555886539.webp?k=0a0e57b76947577a91608218ba5627ee68e48010cba3e298e5aeb0b3352d976a&o=" alt="Rooms">
+      <div class="service-box-content">
+        <h4>Get Rooms</h4>
+        <p>Domestic & International Hotels</p>
+      </div>
+    </a>
+
+    <!-- Forex -->
+    <a class="service-box" href="https://sastotickets.com/" target="_blank">
+      <img src="https://www.investopedia.com/thmb/iUd1k4-e6NpOOTOpTu_WOuGlnqc=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/5FactorsThatInfluenceExchangeRates-f305d6b13db54aa291ca07f1602d141a.jpg" alt="Forex">
+      <div class="service-box-content">
+        <h4>Get Forex</h4>
+        <p>Purchase of Foreign Currency</p>
+      </div>
+    </a>
+  </div>
+</div>

@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Preparation Class</title>
+     <link rel="stylesheet" href="style.css">
+ <a href="./index.html"></a>
+    <style>
+        body{
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1IXU22RKMD5UdIAII1m9yu1V9CKpJKhaJPQ&s')
+            ;
+            background-size:cover;
+    
+        }
+        h3{
+            text-align: center;
+        }
+        p{
+            text-align: center;
+        }
+        		.buttons{
+			display: flex;
+			justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 20px 0;
+			
+		}
+        .btn{
+            display: inline-block;
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            color: white;
+            border-radius: 6px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .btn:hover{
+            transform: scale(1.1);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+        }
+        .ielts{background: #d32f2f;}
+        .pte{background: #388e3c;}
+        .duolingo{background: #1976d2;}
+        .japanese{background: #0288d1;}
+        .german{background: #fbc02d;}
+        .counseling{background: rgb(137, 150, 199); 
+        }
+
+        /* footer */
+           * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px 0;
+        }
+
+        .footer {
+            background-color: white;
+            padding: 40px 20px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-content {
+            display: flex;
+            gap: 50px;
+            margin-bottom: 30px;
+        }
+
+        .footer-left {
+            flex: 2;
+            max-width: 400px;
+        }
+
+        .footer-middle {
+            flex: 1;
+        }
+
+        .footer-right {
+            flex: 1.5;
+        }
+
+        /* Company Section */
+        .company-header {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .logo {
+            width: 200px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            margin-bottom: 10px;
+        }
+
+        .logo img {
+            width: 100%;
+            height: auto;
+            max-height: 80px;
+            object-fit: contain;
+        }
+
+        .company-info h2 {
+            display: none;
+        }
+
+        .company-tagline {
+            display: none;
+        }
+
+        .company-description {
+            color: #666;
+            line-height: 1.6;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .comment-section {
+            margin-bottom: 20px;
+        }
+
+        .comment-textarea {
+            width: 100%;
+            min-height: 80px;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            resize: vertical;
+            font-family: inherit;
+            font-size: 14px;
+        }
+
+        .comment-btn {
+            background-color: #1976d2;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 12px;
+            letter-spacing: 0.5px;
+            margin-top: 10px;
+        }
+
+        .comment-btn:hover {
+            background-color: #1565c0;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 8px;
+        }
+
+        .social-link {
+            width: 32px;
+            height: 32px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .facebook { background-color: #3b5998; }
+        .twitter { background-color: #1da1f2; }
+        .instagram { background-color: #e4405f; }
+        .whatsapp { background-color: #25d366; }
+
+        /* Links Section */
+        .footer-section h3 {
+            color: #1976d2;
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .footer-section ul {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+
+        .footer-section li {
+            margin-bottom: 8px;
+        }
+
+        .footer-section a {
+            color: #1976d2;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-section a:hover {
+            text-decoration: underline;
+        }
+
+        /* Contact Section */
+        .contact-info {
+            margin-bottom: 25px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            margin-bottom: 8px;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+
+        .contact-item .icon {
+            color: #1976d2;
+            font-size: 16px;
+            margin-top: 1px;
+            flex-shrink: 0;
+        }
+
+        .contact-item .text {
+            color: #333;
+            flex: 1;
+        }
+
+        .contact-item a {
+            color: #1976d2;
+            text-decoration: none;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .footer-content {
+                flex-direction: column;
+                gap: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+    <div class="navbar">
+      <div class="logo">
+		<a href="index.html">
+			<video autoplay loop muted playsinline>
+				<source src="assets/logo.MP4" type="video/mp4">
+			</video>
+		</a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#aboutus">About Us</a></li>
+        <li>
+          <a href="#StudyAbroad">Study Abroad</a>
+          <div class="dropdown-content">
+            <a href="#canada">CANADA</a>
+            <a href="#usa">USA</a>
+            <a href="#uk">UK</a>
+            <a href="#australia.php">AUSTRALIA</a>
+            <a href="#japan">JAPAN</a>
+            <a href="#india">INDIA</a>
+          </div>
+        </li>
+        <li>
+          <a href="#preparationClass">Preparation Test</a>
+          <div class="dropdown-content">
+            <a href="#ielts">IELTS</a>
+            <a href="#pte">PTE</a>
+            <a href="#gmat">GMAT</a>
+          </div>
+        </li>
+       
+      </ul>
+    </div>
+</nav>
+
+
+
+     <div class="container">
+    <h3>Available Test Preparation Classes</h3>
+    <p>We have best experienced teachers who can guide you prepare for entrance test.</p>
+  <div class="buttons">
+<a href="ielts.html" class="btn ielts">IELTS</a>
+<a href="pte.html" class="btn pte">PTE</a>
+<a href="duolingo.html" class="btn duolingo">DUOLINGO</a>
+<a href="japanese.html" class="btn japanese">JAPANESE</a>
+<a href="#" class="btn german">GERMAN</a>
+<a href="#" class="btn counseling">COUNSELING</a>
+    </div>
+    </div>
+
+     <footer class="footer">
+        <div class="footer-content">
+            <!-- Left Section - Company Info -->
+            <div class="footer-left">
+                <div class="company-header">
+                    <div class="logo">
+                        <img src="everestlogo.jpg" alt="Everest Global Network Logo">
+                    </div>
+                </div>
+                
+                <p class="company-description">
+                    Everest Global Network is your trusted guide to international education, dedicated to helping students unlock global opportunities and achieve their dreams abroad.
+                </p>
+
+                <div class="comment-section">
+                    <textarea class="comment-textarea" placeholder="Leave your comment here..."></textarea>
+                    <button class="comment-btn">PUBLIC COMMENT</button>
+                </div>
+
+                <div class="social-links">
+                    <a href="#" class="social-link facebook">f</a>
+                    <a href="#" class="social-link twitter">t</a>
+                    <a href="#" class="social-link instagram">📷</a>
+                    <a href="#" class="social-link whatsapp">💬</a>
+                </div>
+            </div>
+
+            <!-- Middle Section - Links -->
+            <div class="footer-middle">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Blogs</a></li>
+                        <li><a href="#">Find Universities</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">SOP Tips</a></li>
+                        <li><a href="#">Vacancies</a></li>
+                        <li><a href="#">Application Resource</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Right Section - Contact Info -->
+            <div class="footer-right">
+                <div class="footer-section">
+                    <h3>Head Office</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="icon">📍</span>
+                            <span class="text">Everest Global Network, Tinkune, Kathmandu, Nepal</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">📞</span>
+                            <span class="text">+977-9820556001</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">✉️</span>
+                            <span class="text"><a href="mailto:everestglobalnetwork@gmail.com">everestglobalnetwork@gmail.com</a></span>
+                        </div>
+                    </div>
+
+                    <h3>Branch Office</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="icon">📍</span>
+                            <span class="text">Lakshya Global Network, Main Road-09, Opposite to COBASS College- Biratnagar</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">📞</span>
+                            <span class="text">+977-9829757255</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">✉️</span>
+                            <span class="text"><a href="mailto:lakshyaglobalnetwork@gmail.com">lakshyaglobalnetwork@gmail.com</a></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© Copyright The Origin Tech [2025] All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
